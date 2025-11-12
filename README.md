@@ -1,4 +1,6 @@
-# mongodb_badge_basics
+# Mongo DB
+
+![mongo bagdges](mongodb.png)
 
 One key difference between relational databases like MySQL and non-relational databases like MongoDB is structure: relational databases use fixed schemas with tables and rows, while MongoDB stores data in flexible JSON-like documents, allowing for unstructured or varying data formats. Another difference is scalability—MongoDB scales horizontally more easily across servers, while MySQL typically scales vertically.  
 
